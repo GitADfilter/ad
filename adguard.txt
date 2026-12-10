@@ -1,0 +1,3 @@
+!newtoki 광고 차단
+!정규식 표현
+[$domain=/newtoki\d+\.[a-z]+$/]###main-banner-view
