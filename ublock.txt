@@ -1,0 +1,4 @@
+! 2026. 12. 10. https://newtoki1.org/
+!newtoki1.org##main-banner-view
+/newtoki\d+\.[a-z]+$/###main-banner-view
+!화면 상단 배너 광고들 제거
